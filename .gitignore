@@ -1,0 +1,14 @@
+cat > .gitignore << 'EOF'
+# Artefacts de compilation catkin
+build/
+devel/
+install/
+*.o
+*.so
+
+# Fichiers système
+.vscode/
+*.swp
+*~
+.DS_Store
+EOF

@@ -1,0 +1,1 @@
+#include "cpp_vision_ros/specialised_example.h"
